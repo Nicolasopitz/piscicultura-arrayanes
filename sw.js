@@ -1,5 +1,5 @@
 // Service Worker — Plan de Estudio Los Arrayanes
-const CACHE_NAME = 'los-arrayanes-v1';
+const CACHE_NAME = 'los-arrayanes-v2';
 const ASSETS = [
   './Plan_Estudio_Equipo.html',
   './manifest.json',
